@@ -1,0 +1,212 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #00040F;
+    font-family: 'Poppins', sans-serif;
+}
+
+.container-wide {
+    max-width: 1170px;
+    width: 100%;
+    padding-inline: 16px;
+    margin-inline: auto;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 30px;
+}
+
+.navbar-logo {
+    display: flex;
+    gap: 4px;
+}
+
+.nav-hoobank {
+    display: flex;
+    gap: 0;
+    align-items: center;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.nav-logo-hoo {
+    color: #FFFFFF;
+}
+
+.nav-logo-bank {
+    color: #5ce1e6;
+}
+
+.nav-links {
+    display: flex;
+    gap: 56px;
+}
+
+.nav-link {
+    color: #FFFFFFB2;
+}
+
+.active {
+    color: #FFFFFF;
+}
+
+
+.hero-section {
+    display: flex;
+    padding-block: 191px 143px;
+    position: relative;
+}
+
+.hero-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    position: relative;
+    z-index: 10;
+    max-width: 670px;
+}
+
+.hero-image-container {
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: 100%;
+}
+
+.hero-img {
+    left: 771px;
+    height: 744px;
+    object-fit: contain;
+}
+
+.discount-badge {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 4px 10px;
+    background: linear-gradient(125.17deg, #272727 0%, #11101D 100%);
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.discount-icon {
+    width: 32px;
+    height: 32px;
+    margin-right: 10px;
+}
+
+.discount-text {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.text-white {
+    color: #FFFFFF;
+}
+
+.hero-title-wrapper {
+    width: 100%;
+    position: relative;
+}
+
+.hero-heading {
+    font-family: 'Poppins';
+    font-weight: 600;
+    font-size: 72px;
+    line-height: 140%;
+    color: #FFFFFF;
+}
+
+.text-gradient {
+    background: radial-gradient(64.18% 64.18% at 71.16% 35.69%, #DEF9FA 0.89%, #BEF3F5 17.23%, #9DEDF0 42.04%, #7DE7EB 55.12%, #5CE1E6 71.54%, #33BBCF 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.hero-description {
+    font-family: 'Poppins';
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 170%;
+    color: rgba(255, 255, 255, 0.7);
+    margin-top: 40px;
+    max-width: 483px;
+}
+
+
+.get-started {
+    position: absolute;
+    top: 0;
+    right: 60px;
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    padding: 2px;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.text-cyan {
+    color: #5ce1e6;
+}
+
+.arrow-up {
+    width: 23px;
+    height: 23px;
+    object-fit: contain;
+    margin-left: 5px;
+    display: inline-block;
+}
+
+.stats-section {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+}
+
+.stat-item {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: row;
+    margin: 10px 0;
+}
+
+.stat-value {
+    font-family: 'Poppins';
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 53px;
+    color: #FFFFFF;
+    margin-right: 25px;
+}
+
+.stat-title {
+    font-family: 'Poppins';
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 26px;
+    color: #5ce1e6;
+    text-transform: uppercase;
+}
+
+.divider {
+    color: #FFFFFF99;
+    font-size: 13px;
+}

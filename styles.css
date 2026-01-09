@@ -322,3 +322,100 @@ body {
     color: rgba(255, 255, 255, 0.7);
 }
 
+.billing-section {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding-block: 80px;
+    gap: 80px;
+    position: relative;
+}
+
+.billing-image-container {
+    flex: 1;
+    position: relative;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.billing-img {
+    width: 100%;
+    max-width: 530px;
+    height: auto;
+    object-fit: contain;
+    position: relative;
+    z-index: 5;
+}
+
+.billing-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.billing-heading {
+    font-family: 'Poppins';
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 1.6;
+    color: #FFFFFF;
+    margin-bottom: 24px;
+}
+
+.billing-description {
+    font-family: 'Poppins';
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 48px;
+    max-width: 470px;
+}
+
+.app-buttons {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.btn-app-store {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 8px 9px;
+    cursor: pointer;
+    max-width: 128px;
+    background: #000000;
+}
+
+.btn-app-store svg {
+    width: 30px;
+    height: 30px;
+    margin-right: 12px;
+}
+
+.btn-text-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.small-text {
+    font-family: 'Poppins';
+    font-weight: 400;
+    font-size: 10px;
+    line-height: 12px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.big-text {
+    font-family: 'Poppins';
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 20px;
+    color: #FFFFFF;
+}

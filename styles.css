@@ -321,3 +321,469 @@ body {
     line-height: 24px;
     color: rgba(255, 255, 255, 0.7);
 }
+
+.billing-section {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding-top: 180px;
+}
+
+.billing-image-wrapper {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 60px;
+}
+
+.billing-img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+}
+
+.billing-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.billing-heading {
+    font-family: 'Poppins';
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 160%;
+    letter-spacing: 1%;
+    color: #FFFFFF;
+    margin-bottom: 24px;
+}
+
+.billing-description {
+    font-family: 'Poppins';
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 170%;
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 48px;
+    max-width: 570px;
+}
+
+.app-buttons {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.app-btn {
+    height: 43px;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+.app-btn:hover {
+    opacity: 0.8;
+}
+
+.card-deal-section {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding-top: 180px;
+}
+
+.card-deal-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.card-deal-heading {
+    font-family: 'Poppins';
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 160%;
+    letter-spacing: 1%;
+    color: #FFFFFF;
+    margin-bottom: 24px;
+}
+
+.card-deal-description {
+    font-family: 'Poppins';
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 170%;
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 48px;
+    max-width: 570px;
+}
+
+.card-deal-image-wrapper {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 60px;
+}
+
+.card-deal-img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+}
+
+.testimonials-section {
+    padding-top: 180px;
+}
+
+.testimonials-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 80px;
+}
+
+.testimonials-heading {
+    font-family: 'Poppins';
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 160%;
+    letter-spacing: 1%;
+    color: #FFFFFF;
+}
+
+.testimonials-description {
+    font-family: 'Poppins';
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 170%;
+    color: rgba(255, 255, 255, 0.7);
+    max-width: 450px;
+}
+
+.testimonials-cards {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.testimonial-card {
+    display: flex;
+    flex-direction: column;
+    padding: 48px 40px;
+    border-radius: 20px;
+    background: transparent;
+    flex: 1;
+    min-width: 300px;
+    max-width: 370px;
+    max-height: 395px;
+    transition: background 0.3s;
+}
+
+.testimonial-card:hover {
+    background: linear-gradient(144.39deg, #ffffff -278.56%, #6d6d6d -78.47%, #11101d 91.61%);
+}
+
+.quotes-icon {
+    width: 42.6px;
+    height: 27.6px;
+    margin-bottom: 40px;
+}
+
+.testimonial-text {
+    font-family: 'Poppins';
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 180%;
+    color: #FFFFFF;
+    margin-bottom: 40px;
+    max-width: 290px;
+}
+
+.testimonial-author {
+    bottom: 62px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.author-photo {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+}
+
+.author-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.author-name {
+    font-family: 'Poppins';
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 32px;
+    color: #FFFFFF;
+    margin-bottom: 4px;
+}
+
+.author-title {
+    font-family: 'Poppins';
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.clients-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding-top: 100px;
+    gap: 80px;
+}
+
+.client-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 120px;
+}
+
+.client-logo img {
+    width: 192px;
+    height: auto;
+    object-fit: contain;
+    opacity: 0.7;
+    transition: opacity 0.3s;
+}
+
+.client-logo img:hover {
+    opacity: 1;
+}
+
+.cta-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 48px 64px;
+    background: linear-gradient(-168.39deg, #ffffff -278.56%, #6d6d6d -78.47%, #11101d 91.61%);
+    border-radius: 20px;
+    box-shadow: 0px 20px 100px -10px rgba(66, 71, 91, 0.1);
+    margin-top: 160px;
+}
+
+.cta-content {
+    flex: 1;
+}
+
+.cta-heading {
+    font-family: 'Poppins';
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 166.8%;
+    color: #FFFFFF;
+    margin-bottom: 24px;
+}
+
+.cta-description {
+    font-family: 'Poppins';
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 170%;
+    color: rgba(255, 255, 255, 0.7);
+    max-width: 470px;
+}
+
+.footer-section {
+    padding-top: 160px;
+    padding-bottom: 80px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 64px;
+}
+
+.footer-brand {
+    flex: 1;
+    margin-right: 80px;
+}
+
+.footer-logo {
+    width: 266px;
+    height: auto;
+    margin-bottom: 24px;
+}
+
+.footer-brand-text {
+    font-family: 'Poppins';
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 170%;
+    color: rgba(255, 255, 255, 0.7);
+    max-width: 312px;
+}
+
+.footer-links {
+    flex: 1.5;
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-column-title {
+    font-family: 'Poppins';
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 27px;
+    color: #FFFFFF;
+    margin-bottom: 24px;
+}
+
+.footer-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.footer-link {
+    font-family: 'Poppins';
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: rgba(255, 255, 255, 0.7);
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.footer-link:hover {
+    color: #5ce1e6;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 40px;
+    border-top: 1px solid #3f3e45;
+}
+
+.footer-copyright {
+    font-family: 'Poppins';
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 27px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.social-links {
+    display: flex;
+    gap: 24px;
+}
+
+.social-icon {
+    width: 21px;
+    height: 21px;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+.social-icon:hover {
+    opacity: 0.7;
+}
+
+@media (max-width: 768px) {
+    .hero-section {
+        flex-direction: column;
+        padding-block: 100px 80px;
+    }
+
+    .hero-image-container {
+        position: relative;
+        margin-top: 40px;
+    }
+
+    .hero-img {
+        position: relative;
+        left: 0;
+        width: 100%;
+        height: auto;
+    }
+
+    .hero-heading {
+        font-size: 48px;
+    }
+
+    .get-started {
+        display: none;
+    }
+
+    .business-section,
+    .billing-section,
+    .card-deal-section {
+        flex-direction: column;
+        padding-top: 80px;
+    }
+
+    .billing-image-wrapper,
+    .card-deal-image-wrapper {
+        margin: 40px 0 0 0;
+    }
+
+    .testimonials-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .testimonials-cards {
+        flex-direction: column;
+    }
+
+    .testimonial-card {
+        max-width: 100%;
+    }
+
+    .clients-section {
+        gap: 40px;
+    }
+
+    .cta-section {
+        flex-direction: column;
+        padding: 32px 24px;
+        gap: 24px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .footer-brand {
+        margin-right: 0;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 24px;
+        text-align: center;
+    }
+}
